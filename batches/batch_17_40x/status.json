@@ -1,0 +1,22 @@
+{
+  "batch_id": "batch_17_40x",
+  "category": "中倍 40x (O:20 P:0)",
+  "status": "UNCLAIMED",
+  "claimed_by": "",
+  "last_editor": "",
+  "editors": [],
+  "total_fovs": 20,
+  "done_fovs": 0,
+  "rejected_fovs": 0,
+  "counts": {
+    "I": 0,
+    "P": 0,
+    "PM": 0,
+    "M": 0,
+    "A": 0,
+    "T": 0,
+    "Q": 0,
+    "X": 0
+  },
+  "updated_at": ""
+}
