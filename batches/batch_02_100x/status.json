@@ -1,22 +1,24 @@
 {
   "batch_id": "batch_02_100x",
   "category": "核心 100x (O:25 P:0)",
-  "status": "IN_PROGRESS",
+  "status": "DONE",
   "claimed_by": "朱京豪",
   "last_editor": "朱京豪",
-  "editors": [],
+  "editors": [
+    "朱京豪"
+  ],
   "total_fovs": 25,
-  "done_fovs": 0,
-  "rejected_fovs": 0,
+  "done_fovs": 19,
+  "rejected_fovs": 6,
   "counts": {
-    "I": 0,
-    "P": 0,
-    "PM": 0,
-    "M": 0,
-    "A": 0,
-    "T": 0,
+    "I": 28,
+    "P": 1,
+    "PM": 2,
+    "M": 5,
+    "A": 4,
+    "T": 2,
     "Q": 0,
-    "X": 0
+    "X": 1
   },
-  "updated_at": "2026-12-16 11:31:56"
+  "updated_at": "2026-12-16 11:42:49"
 }
