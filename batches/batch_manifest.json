@@ -1,10 +1,11 @@
 {
-  "schema": "xbswx_exp5_manifest/v3",
-  "created_at": "2026-12-10 21:07:08",
+  "schema": "xbswx_exp5_manifest/v3.1",
+  "created_at": "2026-12-16 13:01:53",
   "batches": [
     {
       "batch_id": "batch_00_01_DONE_100x",
-      "category": "已完成迁移 100x (已有标注)",
+      "split_role": "TRAIN_VAL",
+      "category": "已完成迁移 100x (早期)",
       "total_fovs": 28,
       "init_status": "DONE",
       "o_count": 0,
@@ -14,7 +15,8 @@
     },
     {
       "batch_id": "batch_00_02_DONE_100x",
-      "category": "已完成迁移 100x (已有标注)",
+      "split_role": "TRAIN_VAL",
+      "category": "已完成迁移 100x (早期)",
       "total_fovs": 28,
       "init_status": "DONE",
       "o_count": 19,
@@ -24,7 +26,8 @@
     },
     {
       "batch_id": "batch_00_03_DONE_100x",
-      "category": "已完成迁移 100x (已有标注)",
+      "split_role": "TRAIN_VAL",
+      "category": "已完成迁移 100x (早期)",
       "total_fovs": 28,
       "init_status": "DONE",
       "o_count": 1,
@@ -34,7 +37,8 @@
     },
     {
       "batch_id": "batch_00_04_DONE_100x",
-      "category": "已完成迁移 100x (已有标注)",
+      "split_role": "TRAIN_VAL",
+      "category": "已完成迁移 100x (早期)",
       "total_fovs": 28,
       "init_status": "DONE",
       "o_count": 2,
@@ -44,7 +48,8 @@
     },
     {
       "batch_id": "batch_00_05_DONE_100x",
-      "category": "已完成迁移 100x (已有标注)",
+      "split_role": "TRAIN_VAL",
+      "category": "已完成迁移 100x (早期)",
       "total_fovs": 28,
       "init_status": "DONE",
       "o_count": 0,
@@ -54,7 +59,8 @@
     },
     {
       "batch_id": "batch_00_06_DONE_100x",
-      "category": "已完成迁移 100x (已有标注)",
+      "split_role": "TRAIN_VAL",
+      "category": "已完成迁移 100x (早期)",
       "total_fovs": 24,
       "init_status": "DONE",
       "o_count": 23,
@@ -63,167 +69,151 @@
       "with_actin": 9
     },
     {
-      "batch_id": "batch_01_100x",
-      "category": "核心 100x (O:25 P:0)",
-      "total_fovs": 25,
-      "init_status": "UNCLAIMED",
-      "o_count": 25,
+      "batch_id": "batch_00_07_DONE_100x",
+      "split_role": "TRAIN_VAL",
+      "category": "已完成迁移 100x (新标01-06)",
+      "total_fovs": 24,
+      "init_status": "DONE",
+      "o_count": 24,
       "p_count": 0,
       "with_tub": 24,
       "with_actin": 17
     },
     {
-      "batch_id": "batch_02_100x",
-      "category": "核心 100x (O:25 P:0)",
-      "total_fovs": 25,
-      "init_status": "UNCLAIMED",
-      "o_count": 25,
-      "p_count": 0,
-      "with_tub": 25,
-      "with_actin": 7
-    },
-    {
-      "batch_id": "batch_03_100x",
-      "category": "核心 100x (O:25 P:0)",
-      "total_fovs": 25,
-      "init_status": "UNCLAIMED",
-      "o_count": 25,
+      "batch_id": "batch_00_08_DONE_100x",
+      "split_role": "TRAIN_VAL",
+      "category": "已完成迁移 100x (新标01-06)",
+      "total_fovs": 24,
+      "init_status": "DONE",
+      "o_count": 24,
       "p_count": 0,
       "with_tub": 23,
-      "with_actin": 21
-    },
-    {
-      "batch_id": "batch_04_100x",
-      "category": "核心 100x (O:25 P:0)",
-      "total_fovs": 25,
-      "init_status": "UNCLAIMED",
-      "o_count": 25,
-      "p_count": 0,
-      "with_tub": 21,
-      "with_actin": 2
-    },
-    {
-      "batch_id": "batch_05_100x",
-      "category": "核心 100x (O:25 P:0)",
-      "total_fovs": 25,
-      "init_status": "UNCLAIMED",
-      "o_count": 25,
-      "p_count": 0,
-      "with_tub": 24,
       "with_actin": 16
     },
     {
-      "batch_id": "batch_06_100x",
-      "category": "核心 100x (O:3 P:22)",
-      "total_fovs": 25,
-      "init_status": "UNCLAIMED",
-      "o_count": 3,
-      "p_count": 22,
+      "batch_id": "batch_00_09_DONE_100x",
+      "split_role": "TRAIN_VAL",
+      "category": "已完成迁移 100x (新标01-06)",
+      "total_fovs": 24,
+      "init_status": "DONE",
+      "o_count": 24,
+      "p_count": 0,
       "with_tub": 24,
-      "with_actin": 12
+      "with_actin": 2
     },
     {
-      "batch_id": "batch_07_100x",
-      "category": "核心 100x (O:0 P:25)",
-      "total_fovs": 25,
-      "init_status": "UNCLAIMED",
-      "o_count": 0,
-      "p_count": 25,
-      "with_tub": 16,
-      "with_actin": 0
+      "batch_id": "batch_00_10_DONE_100x",
+      "split_role": "TRAIN_VAL",
+      "category": "已完成迁移 100x (新标01-06)",
+      "total_fovs": 22,
+      "init_status": "DONE",
+      "o_count": 22,
+      "p_count": 0,
+      "with_tub": 22,
+      "with_actin": 17
     },
     {
-      "batch_id": "batch_08_100x",
+      "batch_id": "batch_01_100x",
+      "split_role": "TRAIN_VAL",
       "category": "核心 100x (O:0 P:25)",
       "total_fovs": 25,
       "init_status": "UNCLAIMED",
       "o_count": 0,
       "p_count": 25,
       "with_tub": 22,
-      "with_actin": 8
+      "with_actin": 3
     },
     {
-      "batch_id": "batch_09_100x",
-      "category": "核心 100x (O:0 P:25)",
-      "total_fovs": 25,
-      "init_status": "UNCLAIMED",
-      "o_count": 0,
-      "p_count": 25,
-      "with_tub": 23,
-      "with_actin": 6
-    },
-    {
-      "batch_id": "batch_10_100x",
-      "category": "核心 100x (O:0 P:25)",
-      "total_fovs": 25,
-      "init_status": "UNCLAIMED",
-      "o_count": 0,
-      "p_count": 25,
-      "with_tub": 25,
-      "with_actin": 1
-    },
-    {
-      "batch_id": "batch_11_100x",
-      "category": "核心 100x (O:0 P:25)",
-      "total_fovs": 25,
-      "init_status": "UNCLAIMED",
-      "o_count": 0,
-      "p_count": 25,
-      "with_tub": 24,
-      "with_actin": 11
-    },
-    {
-      "batch_id": "batch_12_100x",
-      "category": "核心 100x (O:0 P:25)",
-      "total_fovs": 25,
-      "init_status": "UNCLAIMED",
-      "o_count": 0,
-      "p_count": 25,
-      "with_tub": 20,
-      "with_actin": 9
-    },
-    {
-      "batch_id": "batch_13_100x",
-      "category": "核心 100x (O:0 P:25)",
-      "total_fovs": 25,
-      "init_status": "UNCLAIMED",
-      "o_count": 0,
-      "p_count": 25,
-      "with_tub": 20,
-      "with_actin": 8
-    },
-    {
-      "batch_id": "batch_14_100x",
+      "batch_id": "batch_02_100x",
+      "split_role": "TRAIN_VAL",
       "category": "核心 100x (O:0 P:25)",
       "total_fovs": 25,
       "init_status": "UNCLAIMED",
       "o_count": 0,
       "p_count": 25,
       "with_tub": 17,
-      "with_actin": 14
-    },
-    {
-      "batch_id": "batch_15_100x",
-      "category": "核心 100x (O:0 P:13)",
-      "total_fovs": 13,
-      "init_status": "UNCLAIMED",
-      "o_count": 0,
-      "p_count": 13,
-      "with_tub": 4,
-      "with_actin": 8
-    },
-    {
-      "batch_id": "batch_16_TEST15_O40x",
-      "category": "独立测试集 15号目录 O40x",
-      "total_fovs": 9,
-      "init_status": "UNCLAIMED",
-      "o_count": 9,
-      "p_count": 0,
-      "with_tub": 5,
       "with_actin": 0
     },
     {
-      "batch_id": "batch_17_40x",
+      "batch_id": "batch_03_100x",
+      "split_role": "TRAIN_VAL",
+      "category": "核心 100x (O:0 P:25)",
+      "total_fovs": 25,
+      "init_status": "UNCLAIMED",
+      "o_count": 0,
+      "p_count": 25,
+      "with_tub": 22,
+      "with_actin": 12
+    },
+    {
+      "batch_id": "batch_04_100x",
+      "split_role": "TRAIN_VAL",
+      "category": "核心 100x (O:0 P:25)",
+      "total_fovs": 25,
+      "init_status": "UNCLAIMED",
+      "o_count": 0,
+      "p_count": 25,
+      "with_tub": 25,
+      "with_actin": 0
+    },
+    {
+      "batch_id": "batch_05_100x",
+      "split_role": "TRAIN_VAL",
+      "category": "核心 100x (O:0 P:25)",
+      "total_fovs": 25,
+      "init_status": "UNCLAIMED",
+      "o_count": 0,
+      "p_count": 25,
+      "with_tub": 25,
+      "with_actin": 4
+    },
+    {
+      "batch_id": "batch_06_100x",
+      "split_role": "TRAIN_VAL",
+      "category": "核心 100x (O:0 P:25)",
+      "total_fovs": 25,
+      "init_status": "UNCLAIMED",
+      "o_count": 0,
+      "p_count": 25,
+      "with_tub": 21,
+      "with_actin": 10
+    },
+    {
+      "batch_id": "batch_07_100x",
+      "split_role": "TRAIN_VAL",
+      "category": "核心 100x (O:0 P:25)",
+      "total_fovs": 25,
+      "init_status": "UNCLAIMED",
+      "o_count": 0,
+      "p_count": 25,
+      "with_tub": 20,
+      "with_actin": 7
+    },
+    {
+      "batch_id": "batch_08_100x",
+      "split_role": "TRAIN_VAL",
+      "category": "核心 100x (O:0 P:25)",
+      "total_fovs": 25,
+      "init_status": "UNCLAIMED",
+      "o_count": 0,
+      "p_count": 25,
+      "with_tub": 13,
+      "with_actin": 16
+    },
+    {
+      "batch_id": "batch_09_100x",
+      "split_role": "TRAIN_VAL",
+      "category": "核心 100x (O:0 P:4)",
+      "total_fovs": 4,
+      "init_status": "UNCLAIMED",
+      "o_count": 0,
+      "p_count": 4,
+      "with_tub": 1,
+      "with_actin": 3
+    },
+    {
+      "batch_id": "batch_10_40x",
+      "split_role": "TRAIN_VAL",
       "category": "中倍 40x (O:20 P:0)",
       "total_fovs": 20,
       "init_status": "UNCLAIMED",
@@ -233,77 +223,85 @@
       "with_actin": 0
     },
     {
-      "batch_id": "batch_18_40x",
+      "batch_id": "batch_11_40x",
+      "split_role": "TRAIN_VAL",
       "category": "中倍 40x (O:20 P:0)",
       "total_fovs": 20,
       "init_status": "UNCLAIMED",
       "o_count": 20,
       "p_count": 0,
       "with_tub": 20,
-      "with_actin": 13
+      "with_actin": 11
     },
     {
-      "batch_id": "batch_19_40x",
+      "batch_id": "batch_12_40x",
+      "split_role": "TRAIN_VAL",
       "category": "中倍 40x (O:20 P:0)",
       "total_fovs": 20,
       "init_status": "UNCLAIMED",
       "o_count": 20,
       "p_count": 0,
       "with_tub": 14,
-      "with_actin": 9
+      "with_actin": 7
     },
     {
-      "batch_id": "batch_20_40x",
-      "category": "中倍 40x (O:13 P:7)",
+      "batch_id": "batch_13_40x",
+      "split_role": "TRAIN_VAL",
+      "category": "中倍 40x (O:20 P:0)",
       "total_fovs": 20,
       "init_status": "UNCLAIMED",
-      "o_count": 13,
-      "p_count": 7,
-      "with_tub": 19,
-      "with_actin": 15
+      "o_count": 20,
+      "p_count": 0,
+      "with_tub": 15,
+      "with_actin": 13
     },
     {
-      "batch_id": "batch_21_40x",
+      "batch_id": "batch_14_40x",
+      "split_role": "TRAIN_VAL",
+      "category": "中倍 40x (O:2 P:18)",
+      "total_fovs": 20,
+      "init_status": "UNCLAIMED",
+      "o_count": 2,
+      "p_count": 18,
+      "with_tub": 20,
+      "with_actin": 13
+    },
+    {
+      "batch_id": "batch_15_40x",
+      "split_role": "TRAIN_VAL",
+      "category": "中倍 40x (O:0 P:20)",
+      "total_fovs": 20,
+      "init_status": "UNCLAIMED",
+      "o_count": 0,
+      "p_count": 20,
+      "with_tub": 17,
+      "with_actin": 10
+    },
+    {
+      "batch_id": "batch_16_40x",
+      "split_role": "TRAIN_VAL",
       "category": "中倍 40x (O:0 P:20)",
       "total_fovs": 20,
       "init_status": "UNCLAIMED",
       "o_count": 0,
       "p_count": 20,
       "with_tub": 14,
-      "with_actin": 8
+      "with_actin": 16
     },
     {
-      "batch_id": "batch_22_40x",
+      "batch_id": "batch_17_40x",
+      "split_role": "TRAIN_VAL",
       "category": "中倍 40x (O:0 P:20)",
       "total_fovs": 20,
       "init_status": "UNCLAIMED",
       "o_count": 0,
       "p_count": 20,
-      "with_tub": 14,
+      "with_tub": 16,
       "with_actin": 9
     },
     {
-      "batch_id": "batch_23_40x",
-      "category": "中倍 40x (O:0 P:20)",
-      "total_fovs": 20,
-      "init_status": "UNCLAIMED",
-      "o_count": 0,
-      "p_count": 20,
-      "with_tub": 14,
-      "with_actin": 9
-    },
-    {
-      "batch_id": "batch_24_40x",
-      "category": "中倍 40x (O:0 P:6)",
-      "total_fovs": 6,
-      "init_status": "UNCLAIMED",
-      "o_count": 0,
-      "p_count": 6,
-      "with_tub": 2,
-      "with_actin": 2
-    },
-    {
-      "batch_id": "batch_25_60x_ND2",
+      "batch_id": "batch_18_60x_ND2",
+      "split_role": "TRAIN_VAL",
       "category": "Nikon 60x 多通道 (O60x)",
       "total_fovs": 24,
       "init_status": "UNCLAIMED",
@@ -313,7 +311,8 @@
       "with_actin": 1
     },
     {
-      "batch_id": "batch_26_60x_ND2",
+      "batch_id": "batch_19_60x_ND2",
+      "split_role": "TRAIN_VAL",
       "category": "Nikon 60x 多通道 (O60x)",
       "total_fovs": 24,
       "init_status": "UNCLAIMED",
@@ -323,7 +322,8 @@
       "with_actin": 0
     },
     {
-      "batch_id": "batch_27_60x_ND2",
+      "batch_id": "batch_20_60x_ND2",
+      "split_role": "TRAIN_VAL",
       "category": "Nikon 60x 多通道 (O60x)",
       "total_fovs": 24,
       "init_status": "UNCLAIMED",
@@ -333,7 +333,8 @@
       "with_actin": 0
     },
     {
-      "batch_id": "batch_28_60x_ND2",
+      "batch_id": "batch_21_60x_ND2",
+      "split_role": "TRAIN_VAL",
       "category": "Nikon 60x 多通道 (O60x)",
       "total_fovs": 24,
       "init_status": "UNCLAIMED",
@@ -343,7 +344,8 @@
       "with_actin": 0
     },
     {
-      "batch_id": "batch_29_60x_ND2",
+      "batch_id": "batch_22_60x_ND2",
+      "split_role": "TRAIN_VAL",
       "category": "Nikon 60x 多通道 (O60x)",
       "total_fovs": 24,
       "init_status": "UNCLAIMED",
@@ -353,7 +355,8 @@
       "with_actin": 7
     },
     {
-      "batch_id": "batch_30_60x_ND2",
+      "batch_id": "batch_23_60x_ND2",
+      "split_role": "TRAIN_VAL",
       "category": "Nikon 60x 多通道 (O60x)",
       "total_fovs": 24,
       "init_status": "UNCLAIMED",
@@ -363,7 +366,8 @@
       "with_actin": 24
     },
     {
-      "batch_id": "batch_31_60x_ND2",
+      "batch_id": "batch_24_60x_ND2",
+      "split_role": "TRAIN_VAL",
       "category": "Nikon 60x 多通道 (O60x)",
       "total_fovs": 18,
       "init_status": "UNCLAIMED",
@@ -371,6 +375,72 @@
       "p_count": 0,
       "with_tub": 18,
       "with_actin": 9
+    },
+    {
+      "batch_id": "batch_TEST_01_100x",
+      "split_role": "EXTERNAL_TEST",
+      "category": "【独立测试集】100x (O:26 P:0)",
+      "total_fovs": 26,
+      "init_status": "UNCLAIMED",
+      "o_count": 26,
+      "p_count": 0,
+      "with_tub": 21,
+      "with_actin": 18
+    },
+    {
+      "batch_id": "batch_TEST_02_100x",
+      "split_role": "EXTERNAL_TEST",
+      "category": "【独立测试集】100x (O:6 P:20)",
+      "total_fovs": 26,
+      "init_status": "UNCLAIMED",
+      "o_count": 6,
+      "p_count": 20,
+      "with_tub": 23,
+      "with_actin": 10
+    },
+    {
+      "batch_id": "batch_TEST_03_100x",
+      "split_role": "EXTERNAL_TEST",
+      "category": "【独立测试集】100x (O:0 P:19)",
+      "total_fovs": 19,
+      "init_status": "UNCLAIMED",
+      "o_count": 0,
+      "p_count": 19,
+      "with_tub": 15,
+      "with_actin": 9
+    },
+    {
+      "batch_id": "batch_TEST_04_40x",
+      "split_role": "EXTERNAL_TEST",
+      "category": "【独立测试集】40x (O:17 P:8)",
+      "total_fovs": 25,
+      "init_status": "UNCLAIMED",
+      "o_count": 17,
+      "p_count": 8,
+      "with_tub": 16,
+      "with_actin": 5
+    },
+    {
+      "batch_id": "batch_TEST_05_40x",
+      "split_role": "EXTERNAL_TEST",
+      "category": "【独立测试集】40x (O:0 P:25)",
+      "total_fovs": 25,
+      "init_status": "UNCLAIMED",
+      "o_count": 0,
+      "p_count": 25,
+      "with_tub": 15,
+      "with_actin": 4
+    },
+    {
+      "batch_id": "batch_TEST_06_40x",
+      "split_role": "EXTERNAL_TEST",
+      "category": "【独立测试集】40x (O:0 P:9)",
+      "total_fovs": 9,
+      "init_status": "UNCLAIMED",
+      "o_count": 0,
+      "p_count": 9,
+      "with_tub": 6,
+      "with_actin": 1
     }
   ]
 }
