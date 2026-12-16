@@ -1,0 +1,24 @@
+{
+  "batch_id": "batch_00_09_DONE_100x",
+  "category": "已完成迁移 100x (新标01-06)",
+  "status": "DONE",
+  "claimed_by": "朱京豪",
+  "last_editor": "朱京豪",
+  "editors": [
+    "朱京豪"
+  ],
+  "total_fovs": 24,
+  "done_fovs": 24,
+  "rejected_fovs": 0,
+  "counts": {
+    "I": 35,
+    "P": 1,
+    "PM": 10,
+    "M": 7,
+    "A": 3,
+    "T": 5,
+    "Q": 1,
+    "X": 0
+  },
+  "updated_at": "2026-12-16 13:01:53"
+}
