@@ -1,9 +1,9 @@
 {
   "batch_id": "batch_05_100x",
   "category": "核心 100x (O:0 P:25)",
-  "status": "UNCLAIMED",
-  "claimed_by": "",
-  "last_editor": "",
+  "status": "IN_PROGRESS",
+  "claimed_by": "朱京豪",
+  "last_editor": "朱京豪",
   "editors": [],
   "total_fovs": 25,
   "done_fovs": 0,
@@ -18,5 +18,5 @@
     "Q": 0,
     "X": 0
   },
-  "updated_at": ""
+  "updated_at": "2026-12-16 20:16:23"
 }
