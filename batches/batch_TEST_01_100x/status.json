@@ -1,22 +1,24 @@
 {
   "batch_id": "batch_TEST_01_100x",
   "category": "【独立测试集】100x (O:26 P:0)",
-  "status": "IN_PROGRESS",
+  "status": "DONE",
   "claimed_by": "朱京豪",
   "last_editor": "朱京豪",
-  "editors": [],
+  "editors": [
+    "朱京豪"
+  ],
   "total_fovs": 26,
-  "done_fovs": 0,
-  "rejected_fovs": 0,
+  "done_fovs": 21,
+  "rejected_fovs": 5,
   "counts": {
-    "I": 0,
+    "I": 18,
     "P": 0,
-    "PM": 0,
+    "PM": 6,
     "M": 0,
-    "A": 0,
-    "T": 0,
-    "Q": 0,
-    "X": 0
+    "A": 2,
+    "T": 11,
+    "Q": 6,
+    "X": 2
   },
-  "updated_at": "2026-12-16 20:50:22"
+  "updated_at": "2026-12-16 20:57:08"
 }
