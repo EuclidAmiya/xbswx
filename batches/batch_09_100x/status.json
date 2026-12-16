@@ -1,11 +1,11 @@
 {
   "batch_id": "batch_09_100x",
-  "category": "核心 100x (O:0 P:25)",
+  "category": "核心 100x (O:0 P:4)",
   "status": "UNCLAIMED",
   "claimed_by": "",
   "last_editor": "",
   "editors": [],
-  "total_fovs": 25,
+  "total_fovs": 4,
   "done_fovs": 0,
   "rejected_fovs": 0,
   "counts": {
