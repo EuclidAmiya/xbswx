@@ -1,6 +1,6 @@
 {
   "batch_id": "batch_00_06_DONE_100x",
-  "category": "已完成迁移 100x (已有标注)",
+  "category": "已完成迁移 100x (早期)",
   "status": "DONE",
   "claimed_by": "Owner_prior",
   "last_editor": "Owner_prior",
@@ -20,5 +20,5 @@
     "Q": 0,
     "X": 4
   },
-  "updated_at": "2026-12-10 18:38:55"
+  "updated_at": "2026-12-16 13:27:01"
 }
