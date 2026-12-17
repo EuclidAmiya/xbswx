@@ -3,22 +3,23 @@
   "category": "已完成迁移 100x (早期)",
   "status": "DONE",
   "claimed_by": "Owner_prior",
-  "last_editor": "Owner_prior",
+  "last_editor": "朱京豪",
   "editors": [
-    "Owner_prior"
+    "Owner_prior",
+    "朱京豪"
   ],
   "total_fovs": 24,
-  "done_fovs": 24,
-  "rejected_fovs": 0,
+  "done_fovs": 17,
+  "rejected_fovs": 7,
   "counts": {
-    "I": 9,
+    "I": 4,
     "P": 0,
-    "PM": 11,
+    "PM": 4,
     "M": 6,
     "A": 2,
     "T": 4,
     "Q": 0,
     "X": 4
   },
-  "updated_at": "2026-12-16 13:27:01"
+  "updated_at": "2026-12-17 16:40:50"
 }
