@@ -3,22 +3,23 @@
   "category": "Nikon 60x 多通道 (O60x)",
   "status": "DONE",
   "claimed_by": "ling",
-  "last_editor": "ling",
+  "last_editor": "朱京豪",
   "editors": [
-    "ling"
+    "ling",
+    "朱京豪"
   ],
   "total_fovs": 24,
   "done_fovs": 23,
   "rejected_fovs": 1,
   "counts": {
     "I": 50,
-    "P": 7,
-    "PM": 6,
+    "P": 5,
+    "PM": 9,
     "M": 8,
     "A": 4,
     "T": 17,
-    "Q": 3,
-    "X": 175
+    "Q": 0,
+    "X": 152
   },
-  "updated_at": "2026-12-17 15:24:24"
+  "updated_at": "2026-12-17 15:57:02"
 }
