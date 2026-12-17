@@ -1,22 +1,24 @@
 {
   "batch_id": "batch_22_60x_ND2",
   "category": "Nikon 60x 多通道 (O60x)",
-  "status": "IN_PROGRESS",
+  "status": "DONE",
   "claimed_by": "ling",
   "last_editor": "ling",
-  "editors": [],
+  "editors": [
+    "ling"
+  ],
   "total_fovs": 24,
-  "done_fovs": 0,
-  "rejected_fovs": 0,
+  "done_fovs": 23,
+  "rejected_fovs": 1,
   "counts": {
-    "I": 0,
-    "P": 0,
-    "PM": 0,
-    "M": 0,
-    "A": 0,
-    "T": 0,
-    "Q": 0,
-    "X": 0
+    "I": 377,
+    "P": 7,
+    "PM": 6,
+    "M": 8,
+    "A": 4,
+    "T": 17,
+    "Q": 3,
+    "X": 182
   },
-  "updated_at": "2026-12-17 14:11:05"
+  "updated_at": "2026-12-17 14:32:05"
 }
