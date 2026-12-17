@@ -1,22 +1,24 @@
 {
   "batch_id": "batch_13_40x",
   "category": "中倍 40x (O:20 P:0)",
-  "status": "IN_PROGRESS",
+  "status": "DONE",
   "claimed_by": "ling",
   "last_editor": "ling",
-  "editors": [],
+  "editors": [
+    "ling"
+  ],
   "total_fovs": 20,
-  "done_fovs": 0,
-  "rejected_fovs": 0,
+  "done_fovs": 10,
+  "rejected_fovs": 10,
   "counts": {
-    "I": 0,
+    "I": 181,
     "P": 0,
-    "PM": 0,
-    "M": 0,
-    "A": 0,
-    "T": 0,
-    "Q": 0,
-    "X": 0
+    "PM": 2,
+    "M": 4,
+    "A": 3,
+    "T": 5,
+    "Q": 2,
+    "X": 85
   },
-  "updated_at": "2026-12-17 13:16:28"
+  "updated_at": "2026-12-17 13:33:49"
 }
