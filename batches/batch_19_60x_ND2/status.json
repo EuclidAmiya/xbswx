@@ -1,22 +1,24 @@
 {
   "batch_id": "batch_19_60x_ND2",
   "category": "Nikon 60x 多通道 (O60x)",
-  "status": "IN_PROGRESS",
+  "status": "DONE",
   "claimed_by": "朱京豪",
   "last_editor": "朱京豪",
-  "editors": [],
+  "editors": [
+    "朱京豪"
+  ],
   "total_fovs": 24,
-  "done_fovs": 0,
-  "rejected_fovs": 0,
+  "done_fovs": 17,
+  "rejected_fovs": 7,
   "counts": {
-    "I": 0,
+    "I": 5,
     "P": 0,
-    "PM": 0,
-    "M": 0,
-    "A": 0,
-    "T": 0,
+    "PM": 10,
+    "M": 19,
+    "A": 4,
+    "T": 1,
     "Q": 0,
     "X": 0
   },
-  "updated_at": "2026-12-17 15:37:03"
+  "updated_at": "2026-12-17 15:47:36"
 }
