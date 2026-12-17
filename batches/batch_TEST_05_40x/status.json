@@ -4,19 +4,21 @@
   "status": "IN_PROGRESS",
   "claimed_by": "朱京豪",
   "last_editor": "朱京豪",
-  "editors": [],
+  "editors": [
+    "朱京豪"
+  ],
   "total_fovs": 25,
-  "done_fovs": 0,
-  "rejected_fovs": 0,
+  "done_fovs": 4,
+  "rejected_fovs": 2,
   "counts": {
-    "I": 0,
+    "I": 49,
     "P": 0,
-    "PM": 0,
-    "M": 0,
+    "PM": 3,
+    "M": 2,
     "A": 0,
-    "T": 0,
-    "Q": 0,
-    "X": 0
+    "T": 4,
+    "Q": 1,
+    "X": 2
   },
-  "updated_at": "2026-12-17 15:19:13"
+  "updated_at": "2026-12-17 15:22:36"
 }
