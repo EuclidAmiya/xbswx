@@ -8,17 +8,17 @@
     "朱京豪"
   ],
   "total_fovs": 25,
-  "done_fovs": 12,
-  "rejected_fovs": 13,
+  "done_fovs": 11,
+  "rejected_fovs": 14,
   "counts": {
     "I": 90,
-    "P": 0,
+    "P": 1,
     "PM": 4,
     "M": 7,
     "A": 2,
     "T": 4,
-    "Q": 2,
+    "Q": 0,
     "X": 5
   },
-  "updated_at": "2026-12-17 16:05:40"
+  "updated_at": "2026-12-17 16:06:12"
 }
