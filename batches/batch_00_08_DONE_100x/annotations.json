@@ -552,7 +552,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-16 11:58:40",
+      "updated_at": "2026-12-17 12:58:47",
       "n_cells": 1,
       "n_mitotic_cand": 0,
       "n_merge_pair_cand": 0,
@@ -575,10 +575,10 @@
           "touches_border": false,
           "auto_flag": "MANUAL_DRAW",
           "merge_partner": null,
-          "label": "Q",
+          "label": "PM",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-16 11:58:40"
+          "updated_at": "2026-12-17 12:58:38"
         }
       ]
     },
