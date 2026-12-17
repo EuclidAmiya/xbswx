@@ -122,7 +122,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-16 20:49:50",
+      "updated_at": "2026-12-17 16:32:02",
       "n_cells": 8,
       "n_mitotic_cand": 0,
       "n_merge_pair_cand": 0,
@@ -168,29 +168,6 @@
           "merge_partner": null,
           "label": "X",
           "verified": true
-        },
-        {
-          "cell_id": 4,
-          "cx": 3144,
-          "cy": 866,
-          "x0": 2870,
-          "y0": 563,
-          "x1": 3417,
-          "y1": 1169,
-          "area_px": 331482,
-          "equiv_diam_px": 816.4,
-          "eccentricity": 0.0,
-          "solidity": 1.0,
-          "rel_p90": 1.0,
-          "rel_mean": 1.0,
-          "rel_area": 1.0,
-          "touches_border": false,
-          "auto_flag": "MANUAL_DRAW",
-          "merge_partner": null,
-          "label": "PM",
-          "verified": true,
-          "modified_by": "朱京豪",
-          "updated_at": "2026-12-16 20:49:49"
         }
       ],
       "orig_pred_mag": "P100x"
