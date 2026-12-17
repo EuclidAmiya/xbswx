@@ -25,11 +25,11 @@
       "orig_tub_rel_path": "dataset2\\13\\E1-前期-G-Image Export-33.tif",
       "orig_actin_rel_path": "dataset2\\13\\E1-前期-R-Image Export-34.tif",
       "qc_note": "",
-      "fov_status": "TODO",
+      "fov_status": "DONE",
       "fov_qc_ok": true,
       "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 13:57:58",
       "n_cells": 12,
       "n_mitotic_cand": 3,
       "n_merge_pair_cand": 0,
@@ -53,7 +53,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 2,
@@ -74,7 +74,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 3,
@@ -95,7 +95,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 4,
@@ -116,7 +116,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 5,
@@ -137,7 +137,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 6,
@@ -158,7 +158,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 7,
@@ -178,8 +178,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:57:53"
         },
         {
           "cell_id": 8,
@@ -200,7 +202,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 9,
@@ -220,19 +222,21 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:57:50"
         },
         {
           "cell_id": 10,
-          "cx": 1087,
-          "cy": 948,
-          "x0": 928,
-          "y0": 848,
-          "x1": 1232,
-          "y1": 1050,
-          "area_px": 38464,
-          "equiv_diam_px": 221.3,
+          "cx": 1086,
+          "cy": 950,
+          "x0": 972,
+          "y0": 874,
+          "x1": 1200,
+          "y1": 1025,
+          "area_px": 34428,
+          "equiv_diam_px": 273.5,
           "eccentricity": 0.753,
           "solidity": 0.876,
           "rel_p90": 1.657,
@@ -241,8 +245,10 @@
           "touches_border": false,
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "P",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:57:32"
         },
         {
           "cell_id": 11,
@@ -263,7 +269,7 @@
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 12,
@@ -284,7 +290,7 @@
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         }
       ]
     },
@@ -309,11 +315,11 @@
       "orig_tub_rel_path": "dataset2\\13\\E1-末期-G-Image Export-30.tif",
       "orig_actin_rel_path": "dataset2\\13\\E1-末期-R-Image Export-31.tif",
       "qc_note": "",
-      "fov_status": "TODO",
+      "fov_status": "DONE",
       "fov_qc_ok": true,
       "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 13:59:44",
       "n_cells": 40,
       "n_mitotic_cand": 4,
       "n_merge_pair_cand": 3,
@@ -337,7 +343,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 2,
@@ -358,7 +364,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 3,
@@ -379,7 +385,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 4,
@@ -399,8 +405,10 @@
           "touches_border": false,
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:30"
         },
         {
           "cell_id": 5,
@@ -420,8 +428,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:32"
         },
         {
           "cell_id": 6,
@@ -442,7 +452,9 @@
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:59:09"
         },
         {
           "cell_id": 7,
@@ -462,8 +474,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:29"
         },
         {
           "cell_id": 8,
@@ -484,7 +498,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 9,
@@ -505,7 +519,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 10,
@@ -525,8 +539,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 15,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:59:28"
         },
         {
           "cell_id": 11,
@@ -546,8 +562,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:36"
         },
         {
           "cell_id": 12,
@@ -568,7 +586,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 13,
@@ -588,8 +606,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:59:40"
         },
         {
           "cell_id": 14,
@@ -610,7 +630,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 15,
@@ -630,8 +650,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 10,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:59:29"
         },
         {
           "cell_id": 16,
@@ -651,8 +673,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:59:26"
         },
         {
           "cell_id": 17,
@@ -673,7 +697,9 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:59"
         },
         {
           "cell_id": 18,
@@ -694,7 +720,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 19,
@@ -715,7 +741,9 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:59:14"
         },
         {
           "cell_id": 20,
@@ -735,29 +763,33 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 23,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:11"
         },
         {
           "cell_id": 21,
-          "cx": 1346,
-          "cy": 862,
-          "x0": 1282,
+          "cx": 1303,
+          "cy": 935,
+          "x0": 1198,
           "y0": 814,
           "x1": 1408,
-          "y1": 914,
-          "area_px": 9572,
-          "equiv_diam_px": 110.4,
-          "eccentricity": 0.782,
-          "solidity": 0.949,
+          "y1": 1056,
+          "area_px": 50820,
+          "equiv_diam_px": 320.4,
+          "eccentricity": 0.85,
+          "solidity": 0.75,
           "rel_p90": 1.836,
           "rel_mean": 1.455,
-          "rel_area": 0.603,
+          "rel_area": 1.224,
           "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 26,
-          "label": "I",
-          "verified": false
+          "auto_flag": "MERGED_AT",
+          "merge_partner": null,
+          "label": "T",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:09"
         },
         {
           "cell_id": 22,
@@ -777,8 +809,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:35"
         },
         {
           "cell_id": 23,
@@ -798,8 +832,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 20,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:55"
         },
         {
           "cell_id": 24,
@@ -819,8 +855,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:37"
         },
         {
           "cell_id": 25,
@@ -840,29 +878,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 26,
-          "cx": 1271,
-          "cy": 1002,
-          "x0": 1198,
-          "y0": 954,
-          "x1": 1338,
-          "y1": 1056,
-          "area_px": 9852,
-          "equiv_diam_px": 112.0,
-          "eccentricity": 0.8,
-          "solidity": 0.971,
-          "rel_p90": 1.631,
-          "rel_mean": 1.377,
-          "rel_area": 0.621,
-          "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 21,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:59:42"
         },
         {
           "cell_id": 27,
@@ -882,8 +901,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:59:03"
         },
         {
           "cell_id": 28,
@@ -903,8 +924,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:38"
         },
         {
           "cell_id": 29,
@@ -924,8 +947,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:59:08"
         },
         {
           "cell_id": 30,
@@ -945,8 +970,10 @@
           "touches_border": false,
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:35"
         },
         {
           "cell_id": 31,
@@ -966,8 +993,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:59:41"
         },
         {
           "cell_id": 32,
@@ -987,8 +1016,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:53"
         },
         {
           "cell_id": 33,
@@ -1008,8 +1039,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:38"
         },
         {
           "cell_id": 34,
@@ -1029,8 +1062,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:52"
         },
         {
           "cell_id": 35,
@@ -1051,7 +1086,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 36,
@@ -1071,8 +1106,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:39"
         },
         {
           "cell_id": 37,
@@ -1092,8 +1129,10 @@
           "touches_border": false,
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:50"
         },
         {
           "cell_id": 38,
@@ -1113,8 +1152,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:40"
         },
         {
           "cell_id": 39,
@@ -1134,8 +1175,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:41"
         },
         {
           "cell_id": 40,
@@ -1155,8 +1198,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:58:41"
         }
       ]
     },
@@ -1181,11 +1226,11 @@
       "orig_tub_rel_path": "",
       "orig_actin_rel_path": "",
       "qc_note": "",
-      "fov_status": "TODO",
+      "fov_status": "DONE",
       "fov_qc_ok": true,
       "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:00:22",
       "n_cells": 32,
       "n_mitotic_cand": 0,
       "n_merge_pair_cand": 1,
@@ -1209,7 +1254,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 2,
@@ -1230,7 +1275,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 3,
@@ -1251,7 +1296,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 4,
@@ -1272,7 +1317,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 5,
@@ -1293,7 +1338,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 6,
@@ -1314,7 +1359,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 7,
@@ -1335,7 +1380,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 8,
@@ -1356,7 +1401,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 9,
@@ -1377,7 +1422,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 10,
@@ -1398,28 +1443,30 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 11,
-          "cx": 1071,
-          "cy": 574,
-          "x0": 960,
+          "cx": 1056,
+          "cy": 623,
+          "x0": 942,
           "y0": 498,
           "x1": 1170,
-          "y1": 646,
-          "area_px": 21608,
-          "equiv_diam_px": 165.9,
-          "eccentricity": 0.757,
-          "solidity": 0.936,
+          "y1": 748,
+          "area_px": 57000,
+          "equiv_diam_px": 338.4,
+          "eccentricity": 0.85,
+          "solidity": 0.75,
           "rel_p90": 1.954,
-          "rel_mean": 1.229,
-          "rel_area": 0.657,
+          "rel_mean": 1.428,
+          "rel_area": 1.166,
           "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 14,
-          "label": "I",
-          "verified": false
+          "auto_flag": "MERGED_AT",
+          "merge_partner": null,
+          "label": "A",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 13:59:54"
         },
         {
           "cell_id": 12,
@@ -1440,7 +1487,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 13,
@@ -1460,29 +1507,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 14,
-          "cx": 1033,
-          "cy": 685,
-          "x0": 942,
-          "y0": 622,
-          "x1": 1122,
-          "y1": 748,
-          "area_px": 16732,
-          "equiv_diam_px": 146.0,
-          "eccentricity": 0.768,
-          "solidity": 0.95,
-          "rel_p90": 1.927,
-          "rel_mean": 1.428,
-          "rel_area": 0.509,
-          "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 11,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:00:06"
         },
         {
           "cell_id": 15,
@@ -1502,8 +1530,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:00:05"
         },
         {
           "cell_id": 16,
@@ -1523,8 +1553,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:00:07"
         },
         {
           "cell_id": 17,
@@ -1545,7 +1577,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 18,
@@ -1566,7 +1598,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 19,
@@ -1587,7 +1619,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 20,
@@ -1608,7 +1640,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 21,
@@ -1629,7 +1661,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 22,
@@ -1650,7 +1682,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 23,
@@ -1671,7 +1703,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 24,
@@ -1692,7 +1724,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 25,
@@ -1713,7 +1745,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 26,
@@ -1734,7 +1766,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 27,
@@ -1755,7 +1787,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 28,
@@ -1776,7 +1808,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 29,
@@ -1797,7 +1829,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 30,
@@ -1818,7 +1850,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 31,
@@ -1839,7 +1871,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 32,
@@ -1860,7 +1892,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         }
       ]
     },
@@ -1885,11 +1917,11 @@
       "orig_tub_rel_path": "dataset2\\13\\后期-G-Image Export-38.tif",
       "orig_actin_rel_path": "dataset2\\13\\后期-R-Image Export-39.tif",
       "qc_note": "",
-      "fov_status": "TODO",
+      "fov_status": "DONE",
       "fov_qc_ok": true,
       "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:01:12",
       "n_cells": 19,
       "n_mitotic_cand": 1,
       "n_merge_pair_cand": 1,
@@ -1913,7 +1945,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 2,
@@ -1934,7 +1966,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 3,
@@ -1955,7 +1987,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 4,
@@ -1976,7 +2008,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 5,
@@ -1997,18 +2029,18 @@
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 6,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 6,
-          "cx": 1365,
-          "cy": 1053,
+          "cx": 1364,
+          "cy": 1056,
           "x0": 1250,
           "y0": 964,
           "x1": 1478,
-          "y1": 1166,
-          "area_px": 33008,
-          "equiv_diam_px": 205.0,
+          "y1": 1149,
+          "area_px": 42180,
+          "equiv_diam_px": 293.6,
           "eccentricity": 0.433,
           "solidity": 0.928,
           "rel_p90": 1.74,
@@ -2017,8 +2049,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 5,
-          "label": "I",
-          "verified": false
+          "label": "A",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:00:51"
         },
         {
           "cell_id": 7,
@@ -2038,8 +2072,10 @@
           "touches_border": false,
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:01:01"
         },
         {
           "cell_id": 8,
@@ -2060,7 +2096,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 9,
@@ -2081,7 +2117,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 10,
@@ -2102,7 +2138,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 11,
@@ -2123,7 +2159,9 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:01:07"
         },
         {
           "cell_id": 12,
@@ -2143,8 +2181,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:01:10"
         },
         {
           "cell_id": 13,
@@ -2165,7 +2205,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 14,
@@ -2185,8 +2225,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:01:09"
         },
         {
           "cell_id": 15,
@@ -2207,7 +2249,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 16,
@@ -2228,7 +2270,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 17,
@@ -2249,7 +2291,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 18,
@@ -2270,7 +2312,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 19,
@@ -2291,7 +2333,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         }
       ]
     },
@@ -2302,8 +2344,8 @@
       "category": "中倍 40x (O:0 P:20)",
       "dataset": "dataset2",
       "subfolder": "21",
-      "mag_code": "P40x",
-      "scale_bucket": "40x_mid_mag",
+      "mag_code": "C100x",
+      "scale_bucket": "100x_high_mag",
       "phase_hint": "A",
       "has_scalebar": false,
       "width": 5472,
@@ -2316,11 +2358,11 @@
       "orig_tub_rel_path": "dataset2\\21\\HOUQI-TUBULIN.jpg",
       "orig_actin_rel_path": "",
       "qc_note": "",
-      "fov_status": "TODO",
+      "fov_status": "DONE",
       "fov_qc_ok": true,
       "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:01:50",
       "n_cells": 12,
       "n_mitotic_cand": 1,
       "n_merge_pair_cand": 1,
@@ -2344,7 +2386,9 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:01:44"
         },
         {
           "cell_id": 2,
@@ -2364,134 +2408,56 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:01:37"
         },
         {
           "cell_id": 3,
-          "cx": 3016,
-          "cy": 1349,
-          "x0": 2962,
-          "y0": 1288,
-          "x1": 3100,
-          "y1": 1416,
-          "area_px": 9856,
-          "equiv_diam_px": 112.0,
-          "eccentricity": 0.723,
-          "solidity": 0.903,
-          "rel_p90": 1.196,
-          "rel_mean": 1.117,
-          "rel_area": 0.404,
-          "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 4,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 4,
-          "cx": 3107,
-          "cy": 1458,
-          "x0": 3022,
-          "y0": 1386,
-          "x1": 3188,
-          "y1": 1532,
-          "area_px": 13436,
-          "equiv_diam_px": 130.8,
-          "eccentricity": 0.895,
-          "solidity": 0.956,
-          "rel_p90": 1.196,
-          "rel_mean": 1.148,
-          "rel_area": 0.55,
-          "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 3,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 5,
-          "cx": 2774,
-          "cy": 1605,
+          "cx": 2926,
+          "cy": 1510,
           "x0": 2664,
-          "y0": 1494,
-          "x1": 2876,
+          "y0": 1288,
+          "x1": 3188,
           "y1": 1732,
-          "area_px": 22624,
-          "equiv_diam_px": 169.7,
-          "eccentricity": 0.946,
-          "solidity": 0.913,
+          "area_px": 232656,
+          "equiv_diam_px": 686.8,
+          "eccentricity": 0.85,
+          "solidity": 0.75,
           "rel_p90": 1.224,
           "rel_mean": 1.154,
-          "rel_area": 0.927,
+          "rel_area": 1.881,
           "touches_border": false,
-          "auto_flag": "MITOTIC_CAND",
+          "auto_flag": "MERGED_AT",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "T",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:01:22"
         },
         {
           "cell_id": 6,
-          "cx": 790,
-          "cy": 2012,
+          "cx": 848,
+          "cy": 2160,
           "x0": 628,
           "y0": 1856,
-          "x1": 986,
-          "y1": 2124,
-          "area_px": 68840,
-          "equiv_diam_px": 296.1,
-          "eccentricity": 0.585,
-          "solidity": 0.962,
-          "rel_p90": 0.958,
-          "rel_mean": 0.984,
-          "rel_area": 2.819,
-          "touches_border": false,
-          "auto_flag": "NORMAL_I",
-          "merge_partner": null,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 7,
-          "cx": 848,
-          "cy": 2186,
-          "x0": 636,
-          "y0": 2122,
-          "x1": 1054,
-          "y1": 2252,
-          "area_px": 46424,
-          "equiv_diam_px": 243.1,
-          "eccentricity": 0.94,
-          "solidity": 0.972,
-          "rel_p90": 1.112,
-          "rel_mean": 1.077,
-          "rel_area": 1.901,
-          "touches_border": false,
-          "auto_flag": "NORMAL_I",
-          "merge_partner": null,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 8,
-          "cx": 892,
-          "cy": 2338,
-          "x0": 694,
-          "y0": 2250,
           "x1": 1068,
           "y1": 2464,
-          "area_px": 58060,
-          "equiv_diam_px": 271.9,
-          "eccentricity": 0.786,
-          "solidity": 0.967,
-          "rel_p90": 1.028,
-          "rel_mean": 1.012,
-          "rel_area": 2.378,
+          "area_px": 267520,
+          "equiv_diam_px": 750.5,
+          "eccentricity": 0.85,
+          "solidity": 0.75,
+          "rel_p90": 1.112,
+          "rel_mean": 1.077,
+          "rel_area": 7.098,
           "touches_border": false,
-          "auto_flag": "NORMAL_I",
+          "auto_flag": "MERGED_BOX",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:01:43"
         },
         {
           "cell_id": 9,
@@ -2511,8 +2477,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:01:46"
         },
         {
           "cell_id": 10,
@@ -2532,8 +2500,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:01:47"
         },
         {
           "cell_id": 11,
@@ -2554,7 +2524,9 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:01:47"
         },
         {
           "cell_id": 12,
@@ -2574,10 +2546,13 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:01:43"
         }
-      ]
+      ],
+      "orig_pred_mag": "P40x"
     },
     {
       "fov_id": "F0568",
@@ -2600,11 +2575,11 @@
       "orig_tub_rel_path": "dataset1\\6\\lyp 实验组1 tub-Image Export-16.jpg",
       "orig_actin_rel_path": "dataset1\\6\\lyp 实验组1 actin-Image Export-14.jpg",
       "qc_note": "CHECK_DRUG_TREAT",
-      "fov_status": "TODO",
-      "fov_qc_ok": true,
-      "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "fov_status": "REJECTED",
+      "fov_qc_ok": false,
+      "reject_reason": "BAD_QUALITY",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:02:10",
       "n_cells": 44,
       "n_mitotic_cand": 4,
       "n_merge_pair_cand": 1,
@@ -3556,11 +3531,11 @@
       "orig_tub_rel_path": "dataset1\\6\\lyp 对照组1 tub-Image Export-13.jpg",
       "orig_actin_rel_path": "dataset1\\6\\lyp 对照组1 actin-Image Export-12.jpg",
       "qc_note": "",
-      "fov_status": "TODO",
-      "fov_qc_ok": true,
-      "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "fov_status": "REJECTED",
+      "fov_qc_ok": false,
+      "reject_reason": "BAD_QUALITY",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:02:15",
       "n_cells": 8,
       "n_mitotic_cand": 0,
       "n_merge_pair_cand": 0,
@@ -3756,11 +3731,11 @@
       "orig_tub_rel_path": "dataset1\\6\\wyc 实验组 tub 1-Image Export-59.jpg",
       "orig_actin_rel_path": "",
       "qc_note": "CHECK_DRUG_TREAT",
-      "fov_status": "TODO",
-      "fov_qc_ok": true,
-      "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "fov_status": "REJECTED",
+      "fov_qc_ok": false,
+      "reject_reason": "BAD_QUALITY",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:02:26",
       "n_cells": 0,
       "n_mitotic_cand": 0,
       "n_merge_pair_cand": 0,
@@ -3787,11 +3762,11 @@
       "orig_tub_rel_path": "dataset1\\6\\wyc 实验组 tub-Image Export-60.jpg",
       "orig_actin_rel_path": "dataset1\\6\\wyc 实验组 actin-Image Export-56.jpg",
       "qc_note": "CHECK_DRUG_TREAT",
-      "fov_status": "TODO",
-      "fov_qc_ok": true,
-      "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "fov_status": "REJECTED",
+      "fov_qc_ok": false,
+      "reject_reason": "BAD_QUALITY",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:02:44",
       "n_cells": 36,
       "n_mitotic_cand": 4,
       "n_merge_pair_cand": 4,
@@ -4255,8 +4230,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:02:35"
         },
         {
           "cell_id": 23,
@@ -4574,12 +4551,12 @@
       "orig_dapi_rel_path": "dataset1\\6\\wyc 实验组 甲醇 dapi-Image Export-61.jpg",
       "orig_tub_rel_path": "dataset1\\6\\wyc 实验组 甲醇 tub-Image Export-62.jpg",
       "orig_actin_rel_path": "",
-      "qc_note": "CHECK_DRUG_TREAT",
-      "fov_status": "TODO",
-      "fov_qc_ok": true,
-      "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "qc_note": "CHECK_DRUG_TREAT | LOW_MAG_<40X",
+      "fov_status": "REJECTED",
+      "fov_qc_ok": false,
+      "reject_reason": "LOW_MAG_<40X",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:02:59",
       "n_cells": 115,
       "n_mitotic_cand": 2,
       "n_merge_pair_cand": 38,
@@ -7022,11 +6999,11 @@
       "orig_tub_rel_path": "dataset1\\6\\wyc 对照组 tub 1-Image Export-52.jpg",
       "orig_actin_rel_path": "",
       "qc_note": "",
-      "fov_status": "TODO",
-      "fov_qc_ok": true,
-      "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "fov_status": "REJECTED",
+      "fov_qc_ok": false,
+      "reject_reason": "BAD_QUALITY",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:03:18",
       "n_cells": 25,
       "n_mitotic_cand": 0,
       "n_merge_pair_cand": 2,
@@ -7133,8 +7110,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:09"
         },
         {
           "cell_id": 6,
@@ -7154,8 +7133,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:08"
         },
         {
           "cell_id": 7,
@@ -7175,8 +7156,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:10"
         },
         {
           "cell_id": 8,
@@ -7196,8 +7179,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:11"
         },
         {
           "cell_id": 9,
@@ -7238,8 +7223,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:12"
         },
         {
           "cell_id": 11,
@@ -7259,8 +7246,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:03"
         },
         {
           "cell_id": 12,
@@ -7280,8 +7269,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:09"
         },
         {
           "cell_id": 13,
@@ -7579,11 +7570,11 @@
       "orig_tub_rel_path": "",
       "orig_actin_rel_path": "",
       "qc_note": "",
-      "fov_status": "TODO",
+      "fov_status": "DONE",
       "fov_qc_ok": true,
       "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:03:52",
       "n_cells": 23,
       "n_mitotic_cand": 1,
       "n_merge_pair_cand": 0,
@@ -7607,7 +7598,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 2,
@@ -7628,7 +7619,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 3,
@@ -7649,7 +7640,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 4,
@@ -7670,7 +7661,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 5,
@@ -7690,8 +7681,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:29"
         },
         {
           "cell_id": 6,
@@ -7711,8 +7704,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:28"
         },
         {
           "cell_id": 7,
@@ -7732,8 +7727,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:27"
         },
         {
           "cell_id": 8,
@@ -7754,7 +7751,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 9,
@@ -7775,7 +7772,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 10,
@@ -7795,19 +7792,21 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:34"
         },
         {
           "cell_id": 11,
-          "cx": 1013,
-          "cy": 829,
+          "cx": 1010,
+          "cy": 828,
           "x0": 916,
           "y0": 744,
           "x1": 1104,
-          "y1": 894,
-          "area_px": 21140,
-          "equiv_diam_px": 164.1,
+          "y1": 912,
+          "area_px": 31584,
+          "equiv_diam_px": 252.1,
           "eccentricity": 0.64,
           "solidity": 0.96,
           "rel_p90": 0.909,
@@ -7817,7 +7816,9 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:45"
         },
         {
           "cell_id": 12,
@@ -7838,7 +7839,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 13,
@@ -7859,7 +7860,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 14,
@@ -7879,8 +7880,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:42"
         },
         {
           "cell_id": 15,
@@ -7900,8 +7903,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:40"
         },
         {
           "cell_id": 16,
@@ -7922,7 +7927,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 17,
@@ -7942,8 +7947,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:36"
         },
         {
           "cell_id": 18,
@@ -7963,8 +7970,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:39"
         },
         {
           "cell_id": 19,
@@ -7985,7 +7994,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 20,
@@ -8005,8 +8014,10 @@
           "touches_border": false,
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:51"
         },
         {
           "cell_id": 21,
@@ -8027,7 +8038,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 22,
@@ -8047,8 +8058,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:48"
         },
         {
           "cell_id": 23,
@@ -8069,7 +8082,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         }
       ]
     },
@@ -8080,8 +8093,8 @@
       "category": "中倍 40x (O:0 P:20)",
       "dataset": "dataset1",
       "subfolder": "9高质量",
-      "mag_code": "P40x",
-      "scale_bucket": "40x_mid_mag",
+      "mag_code": "C100x",
+      "scale_bucket": "100x_high_mag",
       "phase_hint": "",
       "has_scalebar": false,
       "width": 2464,
@@ -8094,11 +8107,11 @@
       "orig_tub_rel_path": "dataset1\\9高质量\\Snap-4574-Image Export-12.jpg",
       "orig_actin_rel_path": "",
       "qc_note": "",
-      "fov_status": "TODO",
+      "fov_status": "DONE",
       "fov_qc_ok": true,
       "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:04:11",
       "n_cells": 8,
       "n_mitotic_cand": 0,
       "n_merge_pair_cand": 0,
@@ -8122,7 +8135,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 2,
@@ -8143,7 +8156,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 3,
@@ -8164,49 +8177,30 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 4,
-          "cx": 1557,
-          "cy": 1102,
-          "x0": 1302,
+          "cx": 1473,
+          "cy": 1207,
+          "x0": 1178,
           "y0": 896,
           "x1": 1768,
-          "y1": 1352,
-          "area_px": 129584,
-          "equiv_diam_px": 406.2,
-          "eccentricity": 0.732,
-          "solidity": 0.976,
-          "rel_p90": 0.979,
-          "rel_mean": 0.967,
-          "rel_area": 1.029,
-          "touches_border": false,
-          "auto_flag": "NORMAL_I",
-          "merge_partner": null,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 5,
-          "cx": 1368,
-          "cy": 1312,
-          "x0": 1178,
-          "y0": 1056,
-          "x1": 1608,
           "y1": 1518,
-          "area_px": 122180,
-          "equiv_diam_px": 394.4,
-          "eccentricity": 0.745,
-          "solidity": 0.977,
+          "area_px": 366980,
+          "equiv_diam_px": 857.3,
+          "eccentricity": 0.85,
+          "solidity": 0.75,
           "rel_p90": 1.021,
           "rel_mean": 1.033,
-          "rel_area": 0.971,
+          "rel_area": 2.0,
           "touches_border": false,
-          "auto_flag": "NORMAL_I",
+          "auto_flag": "MERGED_BOX",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "T",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:03:57"
         },
         {
           "cell_id": 6,
@@ -8227,7 +8221,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 7,
@@ -8248,7 +8242,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 8,
@@ -8269,9 +8263,10 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         }
-      ]
+      ],
+      "orig_pred_mag": "P40x"
     },
     {
       "fov_id": "F0576",
@@ -8294,11 +8289,11 @@
       "orig_tub_rel_path": "dataset1\\10\\Snap-254-Image Export-05.jpg",
       "orig_actin_rel_path": "dataset1\\10\\Snap-255-Image Export-06.jpg",
       "qc_note": "",
-      "fov_status": "TODO",
+      "fov_status": "DONE",
       "fov_qc_ok": true,
       "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:05:40",
       "n_cells": 30,
       "n_mitotic_cand": 1,
       "n_merge_pair_cand": 1,
@@ -8322,7 +8317,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 2,
@@ -8343,7 +8338,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 3,
@@ -8363,8 +8358,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:05:17"
         },
         {
           "cell_id": 4,
@@ -8384,8 +8381,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:05:19"
         },
         {
           "cell_id": 5,
@@ -8406,7 +8405,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 6,
@@ -8426,8 +8425,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:04:23"
         },
         {
           "cell_id": 7,
@@ -8447,8 +8448,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:05:25"
         },
         {
           "cell_id": 8,
@@ -8468,8 +8471,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:04:22"
         },
         {
           "cell_id": 9,
@@ -8489,8 +8494,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "P",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:05:11"
         },
         {
           "cell_id": 10,
@@ -8510,8 +8517,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:04:25"
         },
         {
           "cell_id": 11,
@@ -8531,8 +8540,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:05:27"
         },
         {
           "cell_id": 12,
@@ -8552,8 +8563,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:05:39"
         },
         {
           "cell_id": 13,
@@ -8574,7 +8587,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 14,
@@ -8595,7 +8608,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 15,
@@ -8616,28 +8629,30 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 16,
-          "cx": 947,
-          "cy": 998,
+          "cx": 974,
+          "cy": 1061,
           "x0": 884,
           "y0": 924,
-          "x1": 1010,
-          "y1": 1072,
-          "area_px": 14096,
-          "equiv_diam_px": 134.0,
-          "eccentricity": 0.549,
-          "solidity": 0.965,
+          "x1": 1064,
+          "y1": 1198,
+          "area_px": 49320,
+          "equiv_diam_px": 327.8,
+          "eccentricity": 0.85,
+          "solidity": 0.75,
           "rel_p90": 1.496,
-          "rel_mean": 1.117,
-          "rel_area": 0.634,
+          "rel_mean": 1.136,
+          "rel_area": 1.261,
           "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 18,
-          "label": "I",
-          "verified": false
+          "auto_flag": "MERGED_AT",
+          "merge_partner": null,
+          "label": "T",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:04:54"
         },
         {
           "cell_id": 17,
@@ -8658,49 +8673,30 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 18,
-          "cx": 997,
-          "cy": 1128,
-          "x0": 932,
-          "y0": 1058,
-          "x1": 1064,
-          "y1": 1198,
-          "area_px": 13948,
-          "equiv_diam_px": 133.3,
-          "eccentricity": 0.345,
-          "solidity": 0.966,
-          "rel_p90": 1.462,
-          "rel_mean": 1.136,
-          "rel_area": 0.627,
-          "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 16,
-          "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 19,
-          "cx": 643,
-          "cy": 1142,
+          "cx": 715,
+          "cy": 1188,
           "x0": 580,
           "y0": 1062,
-          "x1": 708,
-          "y1": 1226,
-          "area_px": 16032,
-          "equiv_diam_px": 142.9,
-          "eccentricity": 0.691,
-          "solidity": 0.979,
-          "rel_p90": 1.174,
-          "rel_mean": 1.085,
-          "rel_area": 0.721,
+          "x1": 850,
+          "y1": 1314,
+          "area_px": 68040,
+          "equiv_diam_px": 369.3,
+          "eccentricity": 0.85,
+          "solidity": 0.75,
+          "rel_p90": 1.299,
+          "rel_mean": 1.124,
+          "rel_area": 1.379,
           "touches_border": false,
-          "auto_flag": "NORMAL_I",
+          "auto_flag": "MERGED_BOX",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "T",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:05:06"
         },
         {
           "cell_id": 20,
@@ -8720,29 +8716,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 21,
-          "cx": 784,
-          "cy": 1231,
-          "x0": 722,
-          "y0": 1158,
-          "x1": 850,
-          "y1": 1314,
-          "area_px": 14628,
-          "equiv_diam_px": 136.5,
-          "eccentricity": 0.691,
-          "solidity": 0.979,
-          "rel_p90": 1.299,
-          "rel_mean": 1.124,
-          "rel_area": 0.658,
-          "touches_border": false,
-          "auto_flag": "NORMAL_I",
-          "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:04:28"
         },
         {
           "cell_id": 22,
@@ -8762,8 +8739,10 @@
           "touches_border": false,
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:04:27"
         },
         {
           "cell_id": 23,
@@ -8783,8 +8762,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:04:29"
         },
         {
           "cell_id": 24,
@@ -8804,8 +8785,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:05:33"
         },
         {
           "cell_id": 25,
@@ -8825,8 +8808,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:05:32"
         },
         {
           "cell_id": 26,
@@ -8847,7 +8832,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 27,
@@ -8867,8 +8852,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:04:33"
         },
         {
           "cell_id": 28,
@@ -8889,7 +8876,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 29,
@@ -8909,8 +8896,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:04:32"
         },
         {
           "cell_id": 30,
@@ -8930,8 +8919,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:05:35"
         }
       ]
     },
@@ -8956,11 +8947,11 @@
       "orig_tub_rel_path": "dataset1\\10\\Snap-257-Image Export-08.jpg",
       "orig_actin_rel_path": "dataset1\\10\\Snap-258-Image Export-09.jpg",
       "qc_note": "",
-      "fov_status": "TODO",
+      "fov_status": "DONE",
       "fov_qc_ok": true,
       "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:06:42",
       "n_cells": 26,
       "n_mitotic_cand": 2,
       "n_merge_pair_cand": 0,
@@ -8984,7 +8975,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 2,
@@ -9005,7 +8996,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 3,
@@ -9026,7 +9017,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 4,
@@ -9047,7 +9038,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 5,
@@ -9068,7 +9059,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 6,
@@ -9089,28 +9080,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 7,
-          "cx": 863,
-          "cy": 589,
-          "x0": 844,
-          "y0": 558,
-          "x1": 888,
-          "y1": 616,
-          "area_px": 1812,
-          "equiv_diam_px": 48.0,
-          "eccentricity": 0.682,
-          "solidity": 0.95,
-          "rel_p90": 0.185,
-          "rel_mean": 0.25,
-          "rel_area": 0.051,
-          "touches_border": false,
-          "auto_flag": "NORMAL_I",
-          "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 8,
@@ -9131,7 +9101,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 9,
@@ -9152,28 +9122,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 10,
-          "cx": 90,
-          "cy": 1020,
-          "x0": 58,
-          "y0": 996,
-          "x1": 116,
-          "y1": 1046,
-          "area_px": 1992,
-          "equiv_diam_px": 50.4,
-          "eccentricity": 0.572,
-          "solidity": 0.902,
-          "rel_p90": 0.177,
-          "rel_mean": 0.242,
-          "rel_area": 0.056,
-          "touches_border": false,
-          "auto_flag": "NORMAL_I",
-          "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 11,
@@ -9193,8 +9142,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:05:56"
         },
         {
           "cell_id": 12,
@@ -9215,7 +9166,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 13,
@@ -9236,7 +9187,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 14,
@@ -9257,7 +9208,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 15,
@@ -9277,8 +9228,10 @@
           "touches_border": false,
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "P",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:05:59"
         },
         {
           "cell_id": 16,
@@ -9299,7 +9252,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 17,
@@ -9320,7 +9273,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 18,
@@ -9341,7 +9294,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 19,
@@ -9362,7 +9315,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 20,
@@ -9383,7 +9336,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 21,
@@ -9404,28 +9357,7 @@
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
           "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 22,
-          "cx": 370,
-          "cy": 1706,
-          "x0": 336,
-          "y0": 1670,
-          "x1": 406,
-          "y1": 1746,
-          "area_px": 3692,
-          "equiv_diam_px": 68.6,
-          "eccentricity": 0.538,
-          "solidity": 0.919,
-          "rel_p90": 0.177,
-          "rel_mean": 0.242,
-          "rel_area": 0.103,
-          "touches_border": false,
-          "auto_flag": "NORMAL_I",
-          "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 23,
@@ -9446,28 +9378,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
-        },
-        {
-          "cell_id": 24,
-          "cx": 1502,
-          "cy": 1791,
-          "x0": 1468,
-          "y0": 1754,
-          "x1": 1538,
-          "y1": 1828,
-          "area_px": 3808,
-          "equiv_diam_px": 69.6,
-          "eccentricity": 0.431,
-          "solidity": 0.958,
-          "rel_p90": 0.285,
-          "rel_mean": 0.315,
-          "rel_area": 0.106,
-          "touches_border": false,
-          "auto_flag": "NORMAL_I",
-          "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 25,
@@ -9488,7 +9399,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 26,
@@ -9509,7 +9420,9 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:06:09"
         }
       ]
     },
@@ -9534,11 +9447,11 @@
       "orig_tub_rel_path": "dataset1\\10\\dSnap-260-Image Export-02.jpg",
       "orig_actin_rel_path": "dataset1\\10\\dSnap-261-Image Export-03.jpg",
       "qc_note": "",
-      "fov_status": "TODO",
+      "fov_status": "DONE",
       "fov_qc_ok": true,
       "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:07:37",
       "n_cells": 32,
       "n_mitotic_cand": 1,
       "n_merge_pair_cand": 1,
@@ -9562,7 +9475,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 2,
@@ -9582,8 +9495,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:06:51"
         },
         {
           "cell_id": 3,
@@ -9603,8 +9518,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:06:57"
         },
         {
           "cell_id": 4,
@@ -9625,7 +9542,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 5,
@@ -9645,8 +9562,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:07:30"
         },
         {
           "cell_id": 6,
@@ -9667,7 +9586,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 7,
@@ -9688,7 +9607,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 8,
@@ -9709,49 +9628,30 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 9,
-          "cx": 1768,
-          "cy": 614,
+          "cx": 1845,
+          "cy": 616,
           "x0": 1704,
           "y0": 538,
-          "x1": 1840,
-          "y1": 694,
-          "area_px": 16744,
-          "equiv_diam_px": 146.0,
-          "eccentricity": 0.447,
-          "solidity": 0.984,
-          "rel_p90": 1.36,
-          "rel_mean": 1.11,
-          "rel_area": 0.666,
-          "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 10,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 10,
-          "cx": 1911,
-          "cy": 614,
-          "x0": 1840,
-          "y0": 542,
           "x1": 1986,
-          "y1": 688,
-          "area_px": 16348,
-          "equiv_diam_px": 144.3,
-          "eccentricity": 0.219,
-          "solidity": 0.984,
+          "y1": 694,
+          "area_px": 43992,
+          "equiv_diam_px": 322.3,
+          "eccentricity": 0.85,
+          "solidity": 0.75,
           "rel_p90": 1.36,
           "rel_mean": 1.131,
-          "rel_area": 0.65,
+          "rel_area": 1.316,
           "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 9,
-          "label": "I",
-          "verified": false
+          "auto_flag": "MERGED_AT",
+          "merge_partner": null,
+          "label": "T",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:06:49"
         },
         {
           "cell_id": 11,
@@ -9772,7 +9672,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 12,
@@ -9793,7 +9693,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 13,
@@ -9813,8 +9713,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:07:34"
         },
         {
           "cell_id": 14,
@@ -9834,8 +9736,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:07:32"
         },
         {
           "cell_id": 15,
@@ -9855,8 +9759,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:07:06"
         },
         {
           "cell_id": 16,
@@ -9877,7 +9783,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 17,
@@ -9897,8 +9803,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:07:27"
         },
         {
           "cell_id": 18,
@@ -9919,7 +9827,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 19,
@@ -9940,28 +9848,32 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:07:24"
         },
         {
           "cell_id": 20,
-          "cx": 373,
-          "cy": 1270,
+          "cx": 400,
+          "cy": 1359,
           "x0": 296,
           "y0": 1200,
-          "x1": 450,
-          "y1": 1344,
-          "area_px": 16196,
-          "equiv_diam_px": 143.6,
-          "eccentricity": 0.441,
-          "solidity": 0.981,
+          "x1": 504,
+          "y1": 1518,
+          "area_px": 66144,
+          "equiv_diam_px": 380.0,
+          "eccentricity": 0.85,
+          "solidity": 0.75,
           "rel_p90": 1.344,
           "rel_mean": 1.167,
-          "rel_area": 0.644,
+          "rel_area": 1.331,
           "touches_border": false,
-          "auto_flag": "MITOTIC_CAND",
+          "auto_flag": "MERGED_BOX",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "T",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:07:16"
         },
         {
           "cell_id": 21,
@@ -9982,7 +9894,9 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:07:11"
         },
         {
           "cell_id": 22,
@@ -10003,7 +9917,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 23,
@@ -10024,7 +9938,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 24,
@@ -10045,28 +9959,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 25,
-          "cx": 431,
-          "cy": 1440,
-          "x0": 362,
-          "y0": 1366,
-          "x1": 504,
-          "y1": 1518,
-          "area_px": 17260,
-          "equiv_diam_px": 148.2,
-          "eccentricity": 0.376,
-          "solidity": 0.985,
-          "rel_p90": 1.208,
-          "rel_mean": 1.124,
-          "rel_area": 0.687,
-          "touches_border": false,
-          "auto_flag": "NORMAL_I",
-          "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 26,
@@ -10087,7 +9980,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 27,
@@ -10108,7 +10001,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 28,
@@ -10129,7 +10022,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 29,
@@ -10150,18 +10043,18 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 30,
-          "cx": 1820,
-          "cy": 1802,
+          "cx": 1824,
+          "cy": 1857,
           "x0": 1732,
           "y0": 1756,
           "x1": 1916,
-          "y1": 1878,
-          "area_px": 9948,
-          "equiv_diam_px": 112.5,
+          "y1": 1958,
+          "area_px": 37168,
+          "equiv_diam_px": 273.2,
           "eccentricity": 0.894,
           "solidity": 0.718,
           "rel_p90": 1.064,
@@ -10171,7 +10064,9 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:07:21"
         },
         {
           "cell_id": 31,
@@ -10192,7 +10087,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 32,
@@ -10213,7 +10108,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         }
       ]
     },
@@ -10238,11 +10133,11 @@
       "orig_tub_rel_path": "",
       "orig_actin_rel_path": "",
       "qc_note": "",
-      "fov_status": "TODO",
-      "fov_qc_ok": true,
-      "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "fov_status": "REJECTED",
+      "fov_qc_ok": false,
+      "reject_reason": "BAD_QUALITY",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:07:42",
       "n_cells": 0,
       "n_mitotic_cand": 0,
       "n_merge_pair_cand": 0,
@@ -10269,11 +10164,11 @@
       "orig_tub_rel_path": "dataset1\\13质量高\\Snap-4084-Image Export-10.jpg",
       "orig_actin_rel_path": "",
       "qc_note": "",
-      "fov_status": "TODO",
-      "fov_qc_ok": true,
-      "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "fov_status": "REJECTED",
+      "fov_qc_ok": false,
+      "reject_reason": "BAD_QUALITY",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:07:50",
       "n_cells": 33,
       "n_mitotic_cand": 2,
       "n_merge_pair_cand": 1,
@@ -10994,11 +10889,11 @@
       "orig_tub_rel_path": "dataset1\\13质量高\\Snap-4087-Image Export-12.jpg",
       "orig_actin_rel_path": "",
       "qc_note": "",
-      "fov_status": "TODO",
-      "fov_qc_ok": true,
-      "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "fov_status": "REJECTED",
+      "fov_qc_ok": false,
+      "reject_reason": "BAD_QUALITY",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:07:56",
       "n_cells": 40,
       "n_mitotic_cand": 3,
       "n_merge_pair_cand": 2,
@@ -11026,14 +10921,14 @@
         },
         {
           "cell_id": 2,
-          "cx": 1869,
-          "cy": 145,
+          "cx": 1870,
+          "cy": 148,
           "x0": 1766,
           "y0": 64,
           "x1": 1974,
-          "y1": 228,
-          "area_px": 25684,
-          "equiv_diam_px": 180.8,
+          "y1": 231,
+          "area_px": 34736,
+          "equiv_diam_px": 266.7,
           "eccentricity": 0.621,
           "solidity": 0.984,
           "rel_p90": 1.478,
@@ -11043,7 +10938,9 @@
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": false,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:07:53"
         },
         {
           "cell_id": 3,
@@ -11866,11 +11763,11 @@
       "orig_tub_rel_path": "dataset1\\14\\dzh 2 mt-Image Export-06.jpg",
       "orig_actin_rel_path": "dataset1\\14\\dzh 2 mf-Image Export-05.jpg",
       "qc_note": "",
-      "fov_status": "TODO",
+      "fov_status": "DONE",
       "fov_qc_ok": true,
       "reject_reason": "",
-      "modified_by": "",
-      "updated_at": "",
+      "modified_by": "ling",
+      "updated_at": "2026-12-17 14:10:21",
       "n_cells": 68,
       "n_mitotic_cand": 2,
       "n_merge_pair_cand": 10,
@@ -11894,7 +11791,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 2,
@@ -11915,7 +11812,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 3,
@@ -11936,7 +11833,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 4,
@@ -11956,29 +11853,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 5,
-          "cx": 1102,
-          "cy": 176,
-          "x0": 1034,
-          "y0": 116,
-          "x1": 1172,
-          "y1": 242,
-          "area_px": 13288,
-          "equiv_diam_px": 130.1,
-          "eccentricity": 0.618,
-          "solidity": 0.972,
-          "rel_p90": 1.244,
-          "rel_mean": 1.075,
-          "rel_area": 0.825,
-          "touches_border": false,
-          "auto_flag": "NORMAL_I",
-          "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:08:53"
         },
         {
           "cell_id": 6,
@@ -11999,7 +11877,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 7,
@@ -12019,8 +11897,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:08:44"
         },
         {
           "cell_id": 8,
@@ -12040,8 +11920,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:45"
         },
         {
           "cell_id": 9,
@@ -12062,7 +11944,7 @@
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 10,
@@ -12082,8 +11964,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 11,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:08:49"
         },
         {
           "cell_id": 11,
@@ -12103,8 +11987,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 10,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:08:49"
         },
         {
           "cell_id": 12,
@@ -12125,7 +12011,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 13,
@@ -12146,7 +12032,7 @@
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 14,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 14,
@@ -12166,8 +12052,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 13,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:10:01"
         },
         {
           "cell_id": 15,
@@ -12187,8 +12075,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:08:53"
         },
         {
           "cell_id": 16,
@@ -12209,7 +12099,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 17,
@@ -12230,7 +12120,9 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:10:00"
         },
         {
           "cell_id": 18,
@@ -12251,7 +12143,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 19,
@@ -12270,20 +12162,22 @@
           "rel_area": 0.925,
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 26,
-          "label": "I",
-          "verified": false
+          "merge_partner": null,
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:42"
         },
         {
           "cell_id": 20,
-          "cx": 629,
-          "cy": 1173,
+          "cx": 625,
+          "cy": 1191,
           "x0": 566,
-          "y0": 1130,
+          "y0": 1152,
           "x1": 684,
           "y1": 1230,
-          "area_px": 7780,
-          "equiv_diam_px": 99.5,
+          "area_px": 9204,
+          "equiv_diam_px": 141.4,
           "eccentricity": 0.677,
           "solidity": 0.942,
           "rel_p90": 1.467,
@@ -12292,8 +12186,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 22,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:10:05"
         },
         {
           "cell_id": 21,
@@ -12314,7 +12210,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 22,
@@ -12334,8 +12230,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 20,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:10:05"
         },
         {
           "cell_id": 23,
@@ -12355,8 +12253,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:43"
         },
         {
           "cell_id": 24,
@@ -12376,8 +12276,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 28,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:08:55"
         },
         {
           "cell_id": 25,
@@ -12397,50 +12299,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 26,
-          "cx": 1286,
-          "cy": 1295,
-          "x0": 1174,
-          "y0": 1194,
-          "x1": 1398,
-          "y1": 1410,
-          "area_px": 33848,
-          "equiv_diam_px": 207.6,
-          "eccentricity": 0.673,
-          "solidity": 0.941,
-          "rel_p90": 0.922,
-          "rel_mean": 0.957,
-          "rel_area": 2.101,
-          "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 19,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 27,
-          "cx": 1672,
-          "cy": 1354,
-          "x0": 1590,
-          "y0": 1270,
-          "x1": 1752,
-          "y1": 1444,
-          "area_px": 18064,
-          "equiv_diam_px": 151.7,
-          "eccentricity": 0.832,
-          "solidity": 0.978,
-          "rel_p90": 0.933,
-          "rel_mean": 0.965,
-          "rel_area": 1.121,
-          "touches_border": false,
-          "auto_flag": "NORMAL_I",
-          "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:10:03"
         },
         {
           "cell_id": 28,
@@ -12460,29 +12322,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 24,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 29,
-          "cx": 1149,
-          "cy": 1435,
-          "x0": 998,
-          "y0": 1294,
-          "x1": 1302,
-          "y1": 1566,
-          "area_px": 58428,
-          "equiv_diam_px": 272.8,
-          "eccentricity": 0.586,
-          "solidity": 0.912,
-          "rel_p90": 0.878,
-          "rel_mean": 0.843,
-          "rel_area": 3.627,
-          "touches_border": false,
-          "auto_flag": "NORMAL_I",
-          "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:08:56"
         },
         {
           "cell_id": 30,
@@ -12503,7 +12346,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 31,
@@ -12523,8 +12366,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 37,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:05"
         },
         {
           "cell_id": 32,
@@ -12544,8 +12389,10 @@
           "touches_border": false,
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:20"
         },
         {
           "cell_id": 33,
@@ -12565,8 +12412,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:39"
         },
         {
           "cell_id": 34,
@@ -12587,28 +12436,32 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:08:57"
         },
         {
           "cell_id": 35,
-          "cx": 1697,
-          "cy": 1546,
-          "x0": 1640,
-          "y0": 1470,
+          "cx": 1646,
+          "cy": 1586,
+          "x0": 1535,
+          "y0": 1463,
           "x1": 1758,
-          "y1": 1620,
-          "area_px": 13664,
-          "equiv_diam_px": 131.9,
-          "eccentricity": 0.63,
-          "solidity": 0.977,
-          "rel_p90": 1.189,
-          "rel_mean": 1.133,
-          "rel_area": 0.848,
+          "y1": 1710,
+          "area_px": 55081,
+          "equiv_diam_px": 332.8,
+          "eccentricity": 0.85,
+          "solidity": 0.75,
+          "rel_p90": 1.433,
+          "rel_mean": 1.263,
+          "rel_area": 1.522,
           "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 41,
-          "label": "I",
-          "verified": false
+          "auto_flag": "MERGED_AT",
+          "merge_partner": null,
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:38"
         },
         {
           "cell_id": 36,
@@ -12628,8 +12481,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:47"
         },
         {
           "cell_id": 37,
@@ -12649,8 +12504,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 31,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:05"
         },
         {
           "cell_id": 38,
@@ -12671,28 +12528,30 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 39,
-          "cx": 1840,
-          "cy": 1609,
-          "x0": 1784,
+          "cx": 1834,
+          "cy": 1665,
+          "x0": 1766,
           "y0": 1562,
           "x1": 1902,
-          "y1": 1658,
-          "area_px": 8300,
-          "equiv_diam_px": 102.8,
-          "eccentricity": 0.717,
-          "solidity": 0.971,
+          "y1": 1768,
+          "area_px": 28016,
+          "equiv_diam_px": 246.8,
+          "eccentricity": 0.85,
+          "solidity": 0.75,
           "rel_p90": 2.0,
           "rel_mean": 1.431,
-          "rel_area": 0.515,
+          "rel_area": 1.151,
           "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 46,
-          "label": "I",
-          "verified": false
+          "auto_flag": "MERGED_AT",
+          "merge_partner": null,
+          "label": "A",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:08:14"
         },
         {
           "cell_id": 40,
@@ -12712,29 +12571,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 41,
-          "cx": 1600,
-          "cy": 1629,
-          "x0": 1540,
-          "y0": 1562,
-          "x1": 1654,
-          "y1": 1710,
-          "area_px": 10860,
-          "equiv_diam_px": 117.6,
-          "eccentricity": 0.778,
-          "solidity": 0.918,
-          "rel_p90": 1.433,
-          "rel_mean": 1.263,
-          "rel_area": 0.674,
-          "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 35,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:08:58"
         },
         {
           "cell_id": 42,
@@ -12755,7 +12595,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 43,
@@ -12775,8 +12615,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:03"
         },
         {
           "cell_id": 44,
@@ -12797,7 +12639,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 45,
@@ -12817,29 +12659,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 48,
-          "label": "I",
-          "verified": false
-        },
-        {
-          "cell_id": 46,
-          "cx": 1825,
-          "cy": 1713,
-          "x0": 1766,
-          "y0": 1656,
-          "x1": 1886,
-          "y1": 1768,
-          "area_px": 10248,
-          "equiv_diam_px": 114.2,
-          "eccentricity": 0.531,
-          "solidity": 0.975,
-          "rel_p90": 1.711,
-          "rel_mean": 1.318,
-          "rel_area": 0.636,
-          "touches_border": false,
-          "auto_flag": "MERGE_PAIR_CAND",
-          "merge_partner": 39,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:51"
         },
         {
           "cell_id": 47,
@@ -12859,19 +12682,21 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:04"
         },
         {
           "cell_id": 48,
-          "cx": 1001,
-          "cy": 1738,
-          "x0": 926,
+          "cx": 996,
+          "cy": 1757,
+          "x0": 921,
           "y0": 1680,
           "x1": 1070,
-          "y1": 1810,
-          "area_px": 13580,
-          "equiv_diam_px": 131.5,
+          "y1": 1834,
+          "area_px": 22946,
+          "equiv_diam_px": 214.3,
           "eccentricity": 0.551,
           "solidity": 0.959,
           "rel_p90": 0.9,
@@ -12881,18 +12706,20 @@
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 45,
           "label": "I",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:53"
         },
         {
           "cell_id": 49,
           "cx": 1988,
-          "cy": 1752,
+          "cy": 1757,
           "x0": 1910,
           "y0": 1662,
           "x1": 2066,
-          "y1": 1828,
-          "area_px": 20572,
-          "equiv_diam_px": 161.8,
+          "y1": 1852,
+          "area_px": 29640,
+          "equiv_diam_px": 245.8,
           "eccentricity": 0.549,
           "solidity": 0.983,
           "rel_p90": 1.089,
@@ -12902,7 +12729,9 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:10:19"
         },
         {
           "cell_id": 50,
@@ -12922,8 +12751,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:02"
         },
         {
           "cell_id": 51,
@@ -12943,8 +12774,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:08:59"
         },
         {
           "cell_id": 52,
@@ -12965,7 +12798,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 53,
@@ -12985,8 +12818,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:00"
         },
         {
           "cell_id": 54,
@@ -13006,8 +12841,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:02"
         },
         {
           "cell_id": 55,
@@ -13028,7 +12865,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 56,
@@ -13049,7 +12886,7 @@
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 62,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 57,
@@ -13070,7 +12907,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 58,
@@ -13091,7 +12928,7 @@
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
           "label": "I",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 59,
@@ -13111,8 +12948,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:01"
         },
         {
           "cell_id": 60,
@@ -13132,8 +12971,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:00"
         },
         {
           "cell_id": 61,
@@ -13154,7 +12995,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 62,
@@ -13174,8 +13015,10 @@
           "touches_border": false,
           "auto_flag": "MERGE_PAIR_CAND",
           "merge_partner": 56,
-          "label": "I",
-          "verified": false
+          "label": "X",
+          "verified": true,
+          "modified_by": "ling",
+          "updated_at": "2026-12-17 14:09:57"
         },
         {
           "cell_id": 63,
@@ -13196,7 +13039,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 64,
@@ -13217,7 +13060,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 65,
@@ -13238,7 +13081,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 66,
@@ -13259,7 +13102,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 67,
@@ -13280,7 +13123,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         },
         {
           "cell_id": 68,
@@ -13301,7 +13144,7 @@
           "auto_flag": "BORDER_X",
           "merge_partner": null,
           "label": "X",
-          "verified": false
+          "verified": true
         }
       ]
     }
