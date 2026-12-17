@@ -428,7 +428,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-10 21:54:29",
+      "updated_at": "2026-12-17 16:11:00",
       "n_cells": 4,
       "n_mitotic_cand": 1,
       "n_merge_pair_cand": 0,
@@ -504,14 +504,14 @@
         },
         {
           "cell_id": 7,
-          "cx": 1147,
-          "cy": 1337,
-          "x0": 910,
+          "cx": 1126,
+          "cy": 1335,
+          "x0": 869,
           "y0": 1100,
           "x1": 1384,
           "y1": 1570,
-          "area_px": 175412,
-          "equiv_diam_px": 472.6,
+          "area_px": 242050,
+          "equiv_diam_px": 697.2,
           "eccentricity": 0.244,
           "solidity": 0.993,
           "rel_p90": 1.305,
@@ -523,7 +523,7 @@
           "label": "P",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-10 21:54:16"
+          "updated_at": "2026-12-17 16:10:54"
         }
       ]
     },
