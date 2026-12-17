@@ -1,24 +1,24 @@
 {
   "batch_id": "batch_TEST_05_40x",
   "category": "【独立测试集】40x (O:0 P:25)",
-  "status": "IN_PROGRESS",
+  "status": "DONE",
   "claimed_by": "朱京豪",
   "last_editor": "朱京豪",
   "editors": [
     "朱京豪"
   ],
   "total_fovs": 25,
-  "done_fovs": 4,
-  "rejected_fovs": 2,
+  "done_fovs": 12,
+  "rejected_fovs": 13,
   "counts": {
-    "I": 49,
+    "I": 90,
     "P": 0,
-    "PM": 3,
-    "M": 2,
-    "A": 0,
+    "PM": 4,
+    "M": 7,
+    "A": 2,
     "T": 4,
-    "Q": 1,
-    "X": 2
+    "Q": 2,
+    "X": 5
   },
-  "updated_at": "2026-12-17 15:22:36"
+  "updated_at": "2026-12-17 15:31:37"
 }
