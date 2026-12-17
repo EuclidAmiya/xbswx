@@ -184,7 +184,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-17 15:11:53",
+      "updated_at": "2026-12-17 16:04:52",
       "n_cells": 12,
       "n_mitotic_cand": 1,
       "n_merge_pair_cand": 1,
@@ -234,29 +234,6 @@
           "verified": true,
           "modified_by": "朱京豪",
           "updated_at": "2026-12-17 15:11:51"
-        },
-        {
-          "cell_id": 10,
-          "cx": 153,
-          "cy": 1723,
-          "x0": 66,
-          "y0": 1594,
-          "x1": 240,
-          "y1": 1852,
-          "area_px": 44892,
-          "equiv_diam_px": 311.2,
-          "eccentricity": 0.85,
-          "solidity": 0.75,
-          "rel_p90": 1.235,
-          "rel_mean": 1.201,
-          "rel_area": 4.777,
-          "touches_border": false,
-          "auto_flag": "MERGED_AT",
-          "merge_partner": null,
-          "label": "Q",
-          "verified": true,
-          "modified_by": "朱京豪",
-          "updated_at": "2026-12-17 15:11:40"
         }
       ]
     },
@@ -347,7 +324,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-17 15:13:00",
+      "updated_at": "2026-12-17 16:05:19",
       "n_cells": 18,
       "n_mitotic_cand": 1,
       "n_merge_pair_cand": 0,
@@ -470,13 +447,13 @@
         {
           "cell_id": 6,
           "cx": 376,
-          "cy": 352,
+          "cy": 364,
           "x0": 269,
-          "y0": 229,
+          "y0": 253,
           "x1": 482,
           "y1": 475,
-          "area_px": 52398,
-          "equiv_diam_px": 325.4,
+          "area_px": 47286,
+          "equiv_diam_px": 307.7,
           "eccentricity": 0.0,
           "solidity": 1.0,
           "rel_p90": 1.0,
@@ -485,10 +462,10 @@
           "touches_border": false,
           "auto_flag": "MANUAL_DRAW",
           "merge_partner": null,
-          "label": "Q",
+          "label": "P",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-17 15:12:58"
+          "updated_at": "2026-12-17 16:05:16"
         }
       ]
     },
