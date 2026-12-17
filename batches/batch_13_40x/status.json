@@ -8,17 +8,17 @@
     "ling"
   ],
   "total_fovs": 20,
-  "done_fovs": 10,
-  "rejected_fovs": 10,
+  "done_fovs": 13,
+  "rejected_fovs": 7,
   "counts": {
-    "I": 181,
+    "I": 9,
     "P": 0,
     "PM": 2,
-    "M": 4,
-    "A": 3,
+    "M": 5,
+    "A": 4,
     "T": 5,
     "Q": 2,
-    "X": 85
+    "X": 89
   },
-  "updated_at": "2026-12-17 13:33:49"
+  "updated_at": "2026-12-17 15:04:55"
 }
