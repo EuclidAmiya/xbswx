@@ -3,9 +3,10 @@
   "category": "中倍 40x (O:20 P:0)",
   "status": "DONE",
   "claimed_by": "ling",
-  "last_editor": "ling",
+  "last_editor": "朱京豪",
   "editors": [
-    "ling"
+    "ling",
+    "朱京豪"
   ],
   "total_fovs": 20,
   "done_fovs": 13,
@@ -17,8 +18,8 @@
     "M": 5,
     "A": 4,
     "T": 5,
-    "Q": 2,
-    "X": 89
+    "Q": 0,
+    "X": 69
   },
-  "updated_at": "2026-12-17 15:09:22"
+  "updated_at": "2026-12-17 15:53:23"
 }
