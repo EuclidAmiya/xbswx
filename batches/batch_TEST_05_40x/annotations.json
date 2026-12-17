@@ -1085,7 +1085,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-17 15:22:28",
+      "updated_at": "2026-12-17 16:05:59",
       "n_cells": 34,
       "n_mitotic_cand": 1,
       "n_merge_pair_cand": 0,
@@ -1360,10 +1360,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "Q",
+          "label": "P",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-17 15:22:15"
+          "updated_at": "2026-12-17 16:05:56"
         },
         {
           "cell_id": 25,
@@ -2221,39 +2221,15 @@
       "orig_tub_rel_path": "",
       "orig_actin_rel_path": "",
       "qc_note": "TEACHER_EXTERNAL_TEST",
-      "fov_status": "DONE",
-      "fov_qc_ok": true,
-      "reject_reason": "",
+      "fov_status": "REJECTED",
+      "fov_qc_ok": false,
+      "reject_reason": "BAD_QUALITY",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-17 15:27:45",
+      "updated_at": "2026-12-17 16:06:07",
       "n_cells": 28,
       "n_mitotic_cand": 3,
       "n_merge_pair_cand": 0,
-      "cells": [
-        {
-          "cell_id": 15,
-          "cx": 1408,
-          "cy": 1235,
-          "x0": 1256,
-          "y0": 1072,
-          "x1": 1566,
-          "y1": 1402,
-          "area_px": 75844,
-          "equiv_diam_px": 310.8,
-          "eccentricity": 0.584,
-          "solidity": 0.99,
-          "rel_p90": 1.34,
-          "rel_mean": 1.377,
-          "rel_area": 2.042,
-          "touches_border": false,
-          "auto_flag": "MITOTIC_CAND",
-          "merge_partner": null,
-          "label": "Q",
-          "verified": true,
-          "modified_by": "朱京豪",
-          "updated_at": "2026-12-17 15:27:33"
-        }
-      ]
+      "cells": []
     },
     {
       "fov_id": "F0895",
