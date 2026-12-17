@@ -29,7 +29,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-16 18:23:35",
+      "updated_at": "2026-12-17 13:40:08",
       "n_cells": 6,
       "n_mitotic_cand": 1,
       "n_merge_pair_cand": 0,
@@ -75,10 +75,10 @@
           "touches_border": false,
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
-          "label": "Q",
+          "label": "PM",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-16 18:23:33"
+          "updated_at": "2026-12-17 13:39:59"
         }
       ]
     },
@@ -107,7 +107,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-16 18:23:59",
+      "updated_at": "2026-12-17 13:40:35",
       "n_cells": 5,
       "n_mitotic_cand": 0,
       "n_merge_pair_cand": 0,
@@ -195,21 +195,21 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "Q",
+          "label": "PM",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-16 18:23:48"
+          "updated_at": "2026-12-17 13:40:33"
         },
         {
           "cell_id": 5,
           "cx": 884,
-          "cy": 1218,
+          "cy": 1243,
           "x0": 569,
           "y0": 971,
           "x1": 1198,
-          "y1": 1465,
-          "area_px": 310726,
-          "equiv_diam_px": 799.8,
+          "y1": 1515,
+          "area_px": 342176,
+          "equiv_diam_px": 831.6,
           "eccentricity": 0.554,
           "solidity": 0.993,
           "rel_p90": 1.147,
@@ -218,10 +218,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "Q",
+          "label": "PM",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-16 18:23:57"
+          "updated_at": "2026-12-17 13:40:32"
         }
       ]
     },
@@ -281,7 +281,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-16 18:24:31",
+      "updated_at": "2026-12-17 13:41:08",
       "n_cells": 6,
       "n_mitotic_cand": 0,
       "n_merge_pair_cand": 0,
@@ -367,10 +367,10 @@
           "touches_border": false,
           "auto_flag": "NORMAL_I",
           "merge_partner": null,
-          "label": "Q",
+          "label": "PM",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-16 18:24:26"
+          "updated_at": "2026-12-17 13:40:42"
         },
         {
           "cell_id": 5,
@@ -650,7 +650,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-16 18:26:11",
+      "updated_at": "2026-12-17 13:41:16",
       "n_cells": 9,
       "n_mitotic_cand": 0,
       "n_merge_pair_cand": 1,
@@ -673,10 +673,10 @@
           "touches_border": false,
           "auto_flag": "MERGED_AT",
           "merge_partner": null,
-          "label": "Q",
+          "label": "A",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-16 18:26:10"
+          "updated_at": "2026-12-17 13:41:15"
         },
         {
           "cell_id": 8,
@@ -728,7 +728,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-16 18:26:28",
+      "updated_at": "2026-12-17 13:41:22",
       "n_cells": 8,
       "n_mitotic_cand": 1,
       "n_merge_pair_cand": 0,
@@ -795,10 +795,10 @@
           "touches_border": false,
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
-          "label": "Q",
+          "label": "M",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-16 18:26:27"
+          "updated_at": "2026-12-17 13:41:21"
         },
         {
           "cell_id": 6,
@@ -1148,7 +1148,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-16 18:28:02",
+      "updated_at": "2026-12-17 13:41:34",
       "n_cells": 11,
       "n_mitotic_cand": 2,
       "n_merge_pair_cand": 0,
@@ -1194,10 +1194,10 @@
           "touches_border": false,
           "auto_flag": "MITOTIC_CAND",
           "merge_partner": null,
-          "label": "Q",
+          "label": "M",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-16 18:28:00"
+          "updated_at": "2026-12-17 13:41:34"
         }
       ]
     },
@@ -1325,7 +1325,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-16 18:28:34",
+      "updated_at": "2026-12-17 13:41:45",
       "n_cells": 10,
       "n_mitotic_cand": 0,
       "n_merge_pair_cand": 1,
@@ -1348,10 +1348,10 @@
           "touches_border": false,
           "auto_flag": "MERGED_AT",
           "merge_partner": null,
-          "label": "Q",
+          "label": "A",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-16 18:28:33"
+          "updated_at": "2026-12-17 13:41:44"
         }
       ]
     },
@@ -1380,7 +1380,7 @@
       "fov_qc_ok": true,
       "reject_reason": "",
       "modified_by": "朱京豪",
-      "updated_at": "2026-12-16 18:29:02",
+      "updated_at": "2026-12-17 13:41:53",
       "n_cells": 9,
       "n_mitotic_cand": 1,
       "n_merge_pair_cand": 1,
@@ -1403,10 +1403,10 @@
           "touches_border": false,
           "auto_flag": "MERGED_AT",
           "merge_partner": null,
-          "label": "Q",
+          "label": "A",
           "verified": true,
           "modified_by": "朱京豪",
-          "updated_at": "2026-12-16 18:28:41"
+          "updated_at": "2026-12-17 13:41:49"
         },
         {
           "cell_id": 7,
